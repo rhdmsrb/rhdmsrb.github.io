@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#faf5ef">
   <meta name="description" content="Danny Ko is a USC computer engineering and computer science student building across robotics, embedded systems, and software.">
   <title>Danny Ko — Robotics, Hardware & Software</title>
-  <link rel="stylesheet" href="styles-color.css">
+  <link rel="stylesheet" href="styles-color.css?v=2">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -27,12 +27,12 @@
         <p class="eyebrow">Computer Engineering & Computer Science · USC</p>
         <h1 id="hero-title">Hi, I’m <span>Danny.</span></h1>
         <p class="hero-role">Robotics · Embedded Systems · Software</p>
-        <p class="hero-summary">I build at the boundary of software and the physical world—from haptic perception research to vehicle telemetry and autonomous vision systems.</p>
+        <p class="hero-summary">I build at the boundary of software and the physical world—from haptic perception research to vehicle telemetry and custom hardware.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
           <a class="button button-outline" href="mailto:dannyko@usc.edu">Get in touch <span aria-hidden="true">↗</span></a>
         </div>
-        <p class="hero-note">Currently studying at USC · Expected graduation May 2028</p>
+        <p class="hero-note">Currently studying at USC · Expected graduation May 2029</p>
       </div>
       <div class="hero-photo">
         <div class="portrait-frame"><img src="danny-ko-headshot.jpg" alt="Danny Ko smiling outdoors" width="1400" height="933" fetchpriority="high"></div>
@@ -46,7 +46,7 @@
       <div class="about-copy">
         <h2 id="about-title">I like making technology <em>move.</em></h2>
         <p>I’m a Computer Engineering and Computer Science student at the University of Southern California. I’m interested in work that connects sensing, computation, and real-world systems.</p>
-        <p>Right now, I’m researching haptic perception and texture rendering at USC’s CURVE Lab, building an iOS product at OctoSolutions AI, and contributing vehicle telemetry systems to USC Formula Electric.</p>
+        <p>Right now, I’m researching haptic perception and texture rendering in USC’s HaRVI Lab as a CURVE Fellow, building an iOS product at OctoSolutions AI, and contributing vehicle telemetry systems to USC Formula Electric.</p>
         <a class="inline-link" href="https://www.linkedin.com/in/dannyeunkyu/" target="_blank" rel="noopener noreferrer">More about me on LinkedIn <span aria-hidden="true">↗</span></a>
       </div>
     </section>
@@ -54,7 +54,7 @@
     <section class="work section-wrap" id="work" aria-labelledby="work-title">
       <div class="section-heading">
         <div><div class="section-label"><span>02</span> Selected work</div><h2 id="work-title">Projects & builds<span class="accent">.</span></h2></div>
-        <p>Hands-on work across robotics, embedded systems, and applied machine learning.</p>
+        <p>Hands-on work across robotics, embedded systems, and software.</p>
       </div>
       <div class="project-grid">
         <article class="project-card project-featured">
@@ -63,19 +63,34 @@
           <div class="project-copy"><h3>Haptic perception & texture rendering</h3><p>Built a MuJoCo simulation pipeline for a 7-DoF Franka Panda arm, enabling repeatable evaluation across 100+ contact and texture scenarios. Extending the system to NVIDIA Isaac Sim for sim-to-real transfer.</p><div class="tag-list"><span>MuJoCo</span><span>Isaac Sim</span><span>Robotics</span></div></div>
         </article>
         <article class="project-card">
-          <div class="project-topline"><span>02 / PERSONAL PROJECT</span><span>2026</span></div>
-          <div class="project-visual visual-car" aria-hidden="true"><div class="camera-frame"><i></i><i></i><i></i><b>LANE DETECTED</b></div><div class="car-chip">AI<br>CAR</div></div>
-          <div class="project-copy"><h3>Autonomous AI car</h3><p>Trained a 252K-parameter CNN on Raspberry Pi for camera-based lane following. Added parallel SSD MobileNetV2 detection to stop for pedestrians.</p><div class="tag-list"><span>Python</span><span>TensorFlow</span><span>Raspberry Pi</span><span>OpenCV</span></div></div>
+          <div class="project-topline"><span>02 / ROBOTICS</span><span>2026</span></div>
+          <div class="project-visual"><img class="fit" src="images/robot-hands.jpg" alt="Three robot hand models making a pinch pose" width="1040" height="416" loading="lazy"></div>
+          <div class="project-copy"><h3>Robot hands in the browser</h3><p>20 robot hands you can pose with sliders or drive with your own hand through a camera. Each hand is also tested on simulated grasps in MuJoCo.</p><div class="tag-list"><span>JavaScript</span><span>three.js</span><span>MuJoCo</span><span>Retargeting</span></div><div class="project-links"><a href="https://rhdmsrb.github.io/robot-hand-portfolio/" target="_blank" rel="noopener noreferrer">Open the page <span aria-hidden="true">↗</span></a><a href="https://github.com/rhdmsrb/robot-hand-portfolio" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a></div></div>
         </article>
         <article class="project-card">
-          <div class="project-topline"><span>03 / USC FORMULA ELECTRIC</span><span>2026 — PRESENT</span></div>
-          <div class="project-visual visual-telemetry" aria-hidden="true"><div class="telemetry-screen"><small>LIVE TELEMETRY</small><strong>500<span>kbps</span></strong><div class="telemetry-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>CAN NETWORK · DATA STREAM</small></div></div>
-          <div class="project-copy"><h3>Vehicle telemetry systems</h3><p>Implemented CAN-bus telemetry over a 500 kbps vehicle network, supporting real-time data acquisition and driver display systems.</p><div class="tag-list"><span>C</span><span>Embedded systems</span><span>CAN bus</span></div></div>
+          <div class="project-topline"><span>03 / EMBEDDED SYSTEMS</span><span>2026</span></div>
+          <div class="project-visual"><img class="fit" src="images/iot-radar.jpg" alt="The LCD showing two targets with the alarm armed, and the red alarm LED turned on" width="1040" height="416" loading="lazy"></div>
+          <div class="project-copy"><h3>IoT radar</h3><p>An ESP32-S3 sweeps an ultrasonic sensor and a Raspberry Pi tracks what it sees with a Kalman filter, then raises an alarm. Built with Nathan Ngo for EE 250.</p><div class="tag-list"><span>ESP32-S3</span><span>C++</span><span>Python</span><span>MQTT</span><span>Raspberry Pi</span></div><div class="project-links"><a href="https://github.com/rhdmsrb/iot-radar" target="_blank" rel="noopener noreferrer">Demo and code <span aria-hidden="true">↗</span></a></div></div>
         </article>
         <article class="project-card">
           <div class="project-topline"><span>04 / IOS DEVELOPMENT</span><span>2026 — PRESENT</span></div>
           <div class="project-visual visual-social" aria-hidden="true"><div class="vote-card"><span>YOUR PICK?</span><b>☀</b><div class="vote-options"><i>Option A</i><i>Option B</i></div><small>VOTE · SHARE · REPEAT</small></div></div>
-          <div class="project-copy"><h3>Social voting app</h3><p>Developing a full-stack iOS app with 10+ user-facing screens and 30+ backend operations across authentication, photo voting, social groups, and notifications.</p><div class="tag-list"><span>SwiftUI</span><span>Supabase</span><span>iOS</span></div></div>
+          <div class="project-copy"><h3>CLO-V, a clothing voting app</h3><p>Developing a full-stack iOS app with 10+ user-facing screens and 30+ backend operations across authentication, photo voting, social groups, and notifications.</p><div class="tag-list"><span>SwiftUI</span><span>Supabase</span><span>iOS</span></div><div class="project-links"><a href="https://github.com/rhdmsrb/Clo-v" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>05 / USC FORMULA ELECTRIC</span><span>2026 — PRESENT</span></div>
+          <div class="project-visual visual-telemetry" aria-hidden="true"><div class="telemetry-screen"><small>LIVE TELEMETRY</small><strong>500<span>kbps</span></strong><div class="telemetry-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>CAN NETWORK · DATA STREAM</small></div></div>
+          <div class="project-copy"><h3>Vehicle telemetry systems</h3><p>Implemented CAN-bus telemetry over a 500 kbps vehicle network, supporting real-time data acquisition and driver display systems.</p><div class="tag-list"><span>C</span><span>Embedded systems</span><span>CAN bus</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>06 / PERSONAL PROJECT</span><span>2026</span></div>
+          <div class="project-visual visual-car" aria-hidden="true"><div class="camera-frame"><i></i><i></i><i></i><b>LANE DETECTED</b></div><div class="car-chip">AI<br>CAR</div></div>
+          <div class="project-copy"><h3>Autonomous AI car</h3><p>Trained a 252K-parameter CNN on Raspberry Pi for camera-based lane following. Added parallel SSD MobileNetV2 detection to stop for pedestrians.</p><div class="tag-list"><span>Python</span><span>TensorFlow</span><span>Raspberry Pi</span><span>OpenCV</span></div><div class="project-links"><a href="https://github.com/rhdmsrb/raspberry-pi-aicar" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>07 / PCB DESIGN</span><span>IN PROGRESS</span></div>
+          <div class="project-visual visual-keyboard" aria-hidden="true"><svg viewBox="-6 -6 332 138" width="80%" role="presentation" fill="none" stroke="#fff" stroke-width="1"><rect x="1" y="1" width="18" height="18" rx="2"/><rect x="21" y="1" width="18" height="18" rx="2"/><rect x="41" y="1" width="18" height="18" rx="2"/><rect x="61" y="1" width="18" height="18" rx="2"/><rect x="81" y="1" width="18" height="18" rx="2"/><rect x="101" y="1" width="18" height="18" rx="2"/><rect x="121" y="1" width="18" height="18" rx="2"/><rect x="141" y="1" width="18" height="18" rx="2"/><rect x="161" y="1" width="18" height="18" rx="2"/><rect x="181" y="1" width="18" height="18" rx="2"/><rect x="201" y="1" width="18" height="18" rx="2"/><rect x="221" y="1" width="18" height="18" rx="2"/><rect x="241" y="1" width="18" height="18" rx="2"/><rect x="261" y="1" width="18" height="18" rx="2"/><rect x="281" y="1" width="18" height="18" rx="2"/><rect x="301" y="1" width="18" height="18" rx="2"/><rect x="1" y="27" width="18" height="18" rx="2"/><rect x="21" y="27" width="18" height="18" rx="2"/><rect x="41" y="27" width="18" height="18" rx="2"/><rect x="61" y="27" width="18" height="18" rx="2"/><rect x="81" y="27" width="18" height="18" rx="2"/><rect x="101" y="27" width="18" height="18" rx="2"/><rect x="121" y="27" width="18" height="18" rx="2"/><rect x="141" y="27" width="18" height="18" rx="2"/><rect x="161" y="27" width="18" height="18" rx="2"/><rect x="181" y="27" width="18" height="18" rx="2"/><rect x="201" y="27" width="18" height="18" rx="2"/><rect x="221" y="27" width="18" height="18" rx="2"/><rect x="241" y="27" width="18" height="18" rx="2"/><rect x="261" y="27" width="38" height="18" rx="2"/><rect x="301" y="27" width="18" height="18" rx="2"/><rect x="1" y="47" width="28" height="18" rx="2"/><rect x="31" y="47" width="18" height="18" rx="2"/><rect x="51" y="47" width="18" height="18" rx="2"/><rect x="71" y="47" width="18" height="18" rx="2"/><rect x="91" y="47" width="18" height="18" rx="2"/><rect x="111" y="47" width="18" height="18" rx="2"/><rect x="131" y="47" width="18" height="18" rx="2"/><rect x="151" y="47" width="18" height="18" rx="2"/><rect x="171" y="47" width="18" height="18" rx="2"/><rect x="191" y="47" width="18" height="18" rx="2"/><rect x="211" y="47" width="18" height="18" rx="2"/><rect x="231" y="47" width="18" height="18" rx="2"/><rect x="251" y="47" width="18" height="18" rx="2"/><rect x="271" y="47" width="28" height="18" rx="2"/><rect x="301" y="47" width="18" height="18" rx="2"/><rect x="1" y="67" width="33" height="18" rx="2"/><rect x="36" y="67" width="18" height="18" rx="2"/><rect x="56" y="67" width="18" height="18" rx="2"/><rect x="76" y="67" width="18" height="18" rx="2"/><rect x="96" y="67" width="18" height="18" rx="2"/><rect x="116" y="67" width="18" height="18" rx="2"/><rect x="136" y="67" width="18" height="18" rx="2"/><rect x="156" y="67" width="18" height="18" rx="2"/><rect x="176" y="67" width="18" height="18" rx="2"/><rect x="196" y="67" width="18" height="18" rx="2"/><rect x="216" y="67" width="18" height="18" rx="2"/><rect x="236" y="67" width="18" height="18" rx="2"/><rect x="256" y="67" width="43" height="18" rx="2"/><rect x="301" y="67" width="18" height="18" rx="2"/><rect x="1" y="87" width="43" height="18" rx="2"/><rect x="46" y="87" width="18" height="18" rx="2"/><rect x="66" y="87" width="18" height="18" rx="2"/><rect x="86" y="87" width="18" height="18" rx="2"/><rect x="106" y="87" width="18" height="18" rx="2"/><rect x="126" y="87" width="18" height="18" rx="2"/><rect x="146" y="87" width="18" height="18" rx="2"/><rect x="166" y="87" width="18" height="18" rx="2"/><rect x="186" y="87" width="18" height="18" rx="2"/><rect x="206" y="87" width="18" height="18" rx="2"/><rect x="226" y="87" width="18" height="18" rx="2"/><rect x="246" y="87" width="33" height="18" rx="2"/><rect x="281" y="87" width="18" height="18" rx="2"/><rect x="301" y="87" width="18" height="18" rx="2"/><rect x="1" y="107" width="23" height="18" rx="2"/><rect x="26" y="107" width="23" height="18" rx="2"/><rect x="51" y="107" width="23" height="18" rx="2"/><rect x="76" y="107" width="123" height="18" rx="2"/><rect x="201" y="107" width="18" height="18" rx="2"/><rect x="221" y="107" width="18" height="18" rx="2"/><rect x="241" y="107" width="18" height="18" rx="2"/><rect x="261" y="107" width="18" height="18" rx="2"/><rect x="281" y="107" width="18" height="18" rx="2"/><rect x="301" y="107" width="18" height="18" rx="2"/></svg></div>
+          <div class="project-copy"><h3>75% keyboard PCB</h3><p>An 84-key keyboard with its own RP2040 circuit instead of a plug-in module. I started it to learn how a PCB gets made.</p><div class="tag-list"><span>KiCad</span><span>RP2040</span><span>PCB</span></div><div class="project-links"><a href="https://github.com/rhdmsrb/keyboard75" target="_blank" rel="noopener noreferrer">Design files <span aria-hidden="true">↗</span></a></div></div>
         </article>
       </div>
     </section>
@@ -86,8 +101,8 @@
         <p>Research, product development, and applied robotics.</p>
       </div>
       <div class="experience-list">
-        <article class="experience-item"><div class="experience-date">AUG 2026 — PRESENT</div><div class="experience-main"><h3>Undergraduate Researcher</h3><p class="experience-org">CURVE Lab · USC</p><p>Conduct funded undergraduate research on humanoid haptic perception and texture rendering under Professor Heather Culbertson.</p></div><span class="experience-arrow" aria-hidden="true">↗</span></article>
-        <article class="experience-item"><div class="experience-date">AUG 2026 — PRESENT</div><div class="experience-main"><h3>Full-stack Developer</h3><p class="experience-org">OctoSolutions AI</p><p>Building a full-stack iOS social voting application in SwiftUI and Supabase, spanning app screens and backend operations.</p></div><span class="experience-arrow" aria-hidden="true">↗</span></article>
+        <article class="experience-item"><div class="experience-date">AUG 2026 — PRESENT</div><div class="experience-main"><h3>Undergraduate Researcher</h3><p class="experience-org">HaRVI Lab · USC</p><p>CURVE Fellow. Conduct funded undergraduate research on humanoid haptic perception and texture rendering under Professor Heather Culbertson.</p></div><span class="experience-arrow" aria-hidden="true">↗</span></article>
+        <article class="experience-item"><div class="experience-date">AUG 2026 — PRESENT</div><div class="experience-main"><h3>Full-stack Developer</h3><p class="experience-org">OctoSolutions AI</p><p>Building a full-stack iOS clothing voting app in SwiftUI and Supabase, spanning app screens and backend operations.</p></div><span class="experience-arrow" aria-hidden="true">↗</span></article>
         <article class="experience-item"><div class="experience-date">AUG 2026 — PRESENT</div><div class="experience-main"><h3>Systems Communications</h3><p class="experience-org">USC Formula Electric</p><p>Developing vehicle telemetry over a CAN-bus network for real-time data acquisition and driver displays.</p></div><span class="experience-arrow" aria-hidden="true">↗</span></article>
         <article class="experience-item"><div class="experience-date">MAR — JUN 2026</div><div class="experience-main"><h3>AI & Robotics Research and Strategy Intern</h3><p class="experience-org">RLWRLD</p><p>Curated 200+ hours of robot manipulation data across 18 tasks and 55 deployment environments; prepared benchmark reports and technical briefings.</p></div><span class="experience-arrow" aria-hidden="true">↗</span></article>
         <article class="experience-item"><div class="experience-date">AUG 2024 — FEB 2026</div><div class="experience-main"><h3>Signals Intelligence & Electromagnetic Warfare Operator</h3><p class="experience-org">Republic of Korea Army</p><p>Analyzed real-time electromagnetic spectrum data to detect, classify, and track signal activity in continuous mission environments.</p></div><span class="experience-arrow" aria-hidden="true">↗</span></article>
