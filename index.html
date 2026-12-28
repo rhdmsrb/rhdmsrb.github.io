@@ -18,7 +18,7 @@
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles-color.css?v=3">
+  <link rel="stylesheet" href="styles-color.css?v=4">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -95,28 +95,63 @@
             </div>
           </div>
         </article>
+        <article class="project-card project-featured">
+          <div class="project-topline"><span>03 / WEARABLE SENSING</span><span>2026</span></div>
+          <div class="hands">
+            <figure class="hands-clip">
+              <video src="images/movement-ai/swing.mp4" poster="images/movement-ai/swing.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="A monitor shows a stick figure making a golf swing, from the front and from the side."></video>
+              <figcaption>A golf swing on the monitor, from the front and down the line.</figcaption>
+            </figure>
+            <div class="project-copy">
+              <h3>Movement AI, a golf swing from wearable sensors</h3>
+              <p>Small sensor boards worn on the body measure how a golfer moves. A model turns their readings into a moving stick figure, without a camera.</p>
+              <ol class="hands-steps">
+                <li><b>Sense</b><span>Each board has a motion sensor, storage, a battery and a small motor that can buzz the wearer.</span></li>
+                <li><b>Sync</b><span>A hub sends a Bluetooth beacon ten times a second, so every board’s readings can be put on one clock.</span></li>
+                <li><b>Shrink</b><span>The first nodes were breadboards taped to the wrists. The third version is a custom PCB.</span></li>
+              </ol>
+              <div class="tag-list"><span>nRF52840</span><span>IMU</span><span>Bluetooth LE</span><span>Arduino C++</span><span>PCB</span></div>
+              <p class="hands-note">Team project.</p>
+            </div>
+          </div>
+          <div class="build-log">
+            <h4>How it was built</h4>
+            <div class="build-grid">
+              <figure><a href="images/movement-ai/worn.jpg" target="_blank" rel="noopener"><img src="images/movement-ai/worn.jpg" alt="A person wearing three breadboard sensor nodes, one taped to each wrist and one at the waist" width="1200" height="1600" loading="lazy"></a><figcaption>Breadboard nodes on both wrists and the waist.</figcaption></figure>
+              <figure><a href="images/movement-ai/breadboards.jpg" target="_blank" rel="noopener"><img src="images/movement-ai/breadboards.jpg" alt="Two breadboards, each wired with a microcontroller, motion sensor, microSD slot and power board" width="1600" height="1200" loading="lazy"></a><figcaption>Two breadboard nodes.</figcaption></figure>
+              <figure><a href="images/movement-ai/breadboard-usb.jpg" target="_blank" rel="noopener"><img src="images/movement-ai/breadboard-usb.jpg" alt="One breadboard node plugged in over USB" width="1600" height="1200" loading="lazy"></a><figcaption>One node on USB power.</figcaption></figure>
+              <figure><video src="images/movement-ai/haptic-test.mp4" poster="images/movement-ai/haptic-test.jpg" width="720" height="1280" muted loop playsinline controls preload="none" aria-label="Close-up of a breadboard node with a small vibration motor attached"></video><figcaption>The vibration motor on a breadboard node.</figcaption></figure>
+              <figure class="wide"><video src="images/movement-ai/pose-s0025.mp4" poster="images/movement-ai/pose-s0025.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="A stick figure moves beside three graphs of rotation speed. A red banner says the pose is not reliable."></video><figcaption>Early pose test. The sensor directions were not aligned, so the program marks the pose as unreliable.</figcaption></figure>
+              <figure class="wide"><video src="images/movement-ai/pose-s0026.mp4" poster="images/movement-ai/pose-s0026.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="A second recording of a stick figure beside three graphs of rotation speed, with the same red banner"></video><figcaption>A second test with the same alignment problem.</figcaption></figure>
+              <figure class="fit"><a href="images/movement-ai/pcb-layout.png" target="_blank" rel="noopener"><img src="images/movement-ai/pcb-layout.png" alt="PCB layout of the version 3 node, front and back side by side" width="1840" height="1003" loading="lazy"></a><figcaption>Version 3 PCB layout, front and back.</figcaption></figure>
+              <figure><video src="images/movement-ai/boards-v3.mp4" poster="images/movement-ai/boards-v3.jpg" width="720" height="1280" muted loop playsinline controls preload="none" aria-label="Four assembled green circuit boards with batteries and vibration motors on a desk"></video><figcaption>Four assembled version 3 boards.</figcaption></figure>
+              <figure><a href="images/movement-ai/case.jpg" target="_blank" rel="noopener"><img src="images/movement-ai/case.jpg" alt="Grey 3D-printed cases and lids on a desk" width="1600" height="1200" loading="lazy"></a><figcaption>3D-printed cases.</figcaption></figure>
+              <figure><a href="images/movement-ai/microsd.jpg" target="_blank" rel="noopener"><img src="images/movement-ai/microsd.jpg" alt="Five microSD breakout boards on a desk" width="1200" height="1600" loading="lazy"></a><figcaption>microSD boards for the breadboard nodes.</figcaption></figure>
+            </div>
+          </div>
+        </article>
         <article class="project-card">
-          <div class="project-topline"><span>03 / EMBEDDED SYSTEMS</span><span>2026</span></div>
+          <div class="project-topline"><span>04 / EMBEDDED SYSTEMS</span><span>2026</span></div>
           <div class="project-visual"><img class="fit" src="images/iot-radar.jpg" alt="The LCD showing two targets with the alarm armed, and the red alarm LED turned on" width="1040" height="416" loading="lazy"></div>
           <div class="project-copy"><h3>IoT radar</h3><p>An ESP32-S3 sweeps an ultrasonic sensor and a Raspberry Pi tracks what it sees with a Kalman filter, then raises an alarm. Built with Nathan Ngo for EE 250.</p><div class="tag-list"><span>ESP32-S3</span><span>C++</span><span>Python</span><span>MQTT</span><span>Raspberry Pi</span></div><div class="project-links"><a href="https://github.com/rhdmsrb/iot-radar" target="_blank" rel="noopener noreferrer">Demo and code <span aria-hidden="true">↗</span></a></div></div>
         </article>
         <article class="project-card">
-          <div class="project-topline"><span>04 / IOS DEVELOPMENT</span><span>2026 — PRESENT</span></div>
+          <div class="project-topline"><span>05 / IOS DEVELOPMENT</span><span>2026 — PRESENT</span></div>
           <div class="project-visual visual-social" aria-hidden="true"><div class="vote-card"><span>YOUR PICK?</span><b>☀</b><div class="vote-options"><i>Option A</i><i>Option B</i></div><small>VOTE · SHARE · REPEAT</small></div></div>
           <div class="project-copy"><h3>CLO-V, a clothing voting app</h3><p>Developing a full-stack iOS app with 10+ user-facing screens and 30+ backend operations across authentication, photo voting, social groups, and notifications.</p><div class="tag-list"><span>SwiftUI</span><span>Supabase</span><span>iOS</span></div><div class="project-links"><a href="https://github.com/rhdmsrb/Clo-v" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a></div></div>
         </article>
         <article class="project-card">
-          <div class="project-topline"><span>05 / USC FORMULA ELECTRIC</span><span>2026 — PRESENT</span></div>
+          <div class="project-topline"><span>06 / USC FORMULA ELECTRIC</span><span>2026 — PRESENT</span></div>
           <div class="project-visual visual-telemetry" aria-hidden="true"><div class="telemetry-screen"><small>LIVE TELEMETRY</small><strong>500<span>kbps</span></strong><div class="telemetry-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>CAN NETWORK · DATA STREAM</small></div></div>
           <div class="project-copy"><h3>Vehicle telemetry systems</h3><p>Implemented CAN-bus telemetry over a 500 kbps vehicle network, supporting real-time data acquisition and driver display systems.</p><div class="tag-list"><span>C</span><span>Embedded systems</span><span>CAN bus</span></div></div>
         </article>
         <article class="project-card">
-          <div class="project-topline"><span>06 / PERSONAL PROJECT</span><span>2026</span></div>
+          <div class="project-topline"><span>07 / PERSONAL PROJECT</span><span>2026</span></div>
           <div class="project-visual visual-car" aria-hidden="true"><div class="camera-frame"><i></i><i></i><i></i><b>LANE DETECTED</b></div><div class="car-chip">AI<br>CAR</div></div>
           <div class="project-copy"><h3>Autonomous AI car</h3><p>Trained a 252K-parameter CNN on Raspberry Pi for camera-based lane following. Added parallel SSD MobileNetV2 detection to stop for pedestrians.</p><div class="tag-list"><span>Python</span><span>TensorFlow</span><span>Raspberry Pi</span><span>OpenCV</span></div><div class="project-links"><a href="https://github.com/rhdmsrb/raspberry-pi-aicar" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a></div></div>
         </article>
         <article class="project-card project-featured">
-          <div class="project-topline"><span>07 / PCB DESIGN</span><span>IN PROGRESS</span></div>
+          <div class="project-topline"><span>08 / PCB DESIGN</span><span>IN PROGRESS</span></div>
           <div class="project-visual visual-keyboard" aria-hidden="true"><svg viewBox="-6 -6 332 138" width="80%" role="presentation" fill="none" stroke="#fff" stroke-width="1"><rect x="1" y="1" width="18" height="18" rx="2"/><rect x="21" y="1" width="18" height="18" rx="2"/><rect x="41" y="1" width="18" height="18" rx="2"/><rect x="61" y="1" width="18" height="18" rx="2"/><rect x="81" y="1" width="18" height="18" rx="2"/><rect x="101" y="1" width="18" height="18" rx="2"/><rect x="121" y="1" width="18" height="18" rx="2"/><rect x="141" y="1" width="18" height="18" rx="2"/><rect x="161" y="1" width="18" height="18" rx="2"/><rect x="181" y="1" width="18" height="18" rx="2"/><rect x="201" y="1" width="18" height="18" rx="2"/><rect x="221" y="1" width="18" height="18" rx="2"/><rect x="241" y="1" width="18" height="18" rx="2"/><rect x="261" y="1" width="18" height="18" rx="2"/><rect x="281" y="1" width="18" height="18" rx="2"/><rect x="301" y="1" width="18" height="18" rx="2"/><rect x="1" y="27" width="18" height="18" rx="2"/><rect x="21" y="27" width="18" height="18" rx="2"/><rect x="41" y="27" width="18" height="18" rx="2"/><rect x="61" y="27" width="18" height="18" rx="2"/><rect x="81" y="27" width="18" height="18" rx="2"/><rect x="101" y="27" width="18" height="18" rx="2"/><rect x="121" y="27" width="18" height="18" rx="2"/><rect x="141" y="27" width="18" height="18" rx="2"/><rect x="161" y="27" width="18" height="18" rx="2"/><rect x="181" y="27" width="18" height="18" rx="2"/><rect x="201" y="27" width="18" height="18" rx="2"/><rect x="221" y="27" width="18" height="18" rx="2"/><rect x="241" y="27" width="18" height="18" rx="2"/><rect x="261" y="27" width="38" height="18" rx="2"/><rect x="301" y="27" width="18" height="18" rx="2"/><rect x="1" y="47" width="28" height="18" rx="2"/><rect x="31" y="47" width="18" height="18" rx="2"/><rect x="51" y="47" width="18" height="18" rx="2"/><rect x="71" y="47" width="18" height="18" rx="2"/><rect x="91" y="47" width="18" height="18" rx="2"/><rect x="111" y="47" width="18" height="18" rx="2"/><rect x="131" y="47" width="18" height="18" rx="2"/><rect x="151" y="47" width="18" height="18" rx="2"/><rect x="171" y="47" width="18" height="18" rx="2"/><rect x="191" y="47" width="18" height="18" rx="2"/><rect x="211" y="47" width="18" height="18" rx="2"/><rect x="231" y="47" width="18" height="18" rx="2"/><rect x="251" y="47" width="18" height="18" rx="2"/><rect x="271" y="47" width="28" height="18" rx="2"/><rect x="301" y="47" width="18" height="18" rx="2"/><rect x="1" y="67" width="33" height="18" rx="2"/><rect x="36" y="67" width="18" height="18" rx="2"/><rect x="56" y="67" width="18" height="18" rx="2"/><rect x="76" y="67" width="18" height="18" rx="2"/><rect x="96" y="67" width="18" height="18" rx="2"/><rect x="116" y="67" width="18" height="18" rx="2"/><rect x="136" y="67" width="18" height="18" rx="2"/><rect x="156" y="67" width="18" height="18" rx="2"/><rect x="176" y="67" width="18" height="18" rx="2"/><rect x="196" y="67" width="18" height="18" rx="2"/><rect x="216" y="67" width="18" height="18" rx="2"/><rect x="236" y="67" width="18" height="18" rx="2"/><rect x="256" y="67" width="43" height="18" rx="2"/><rect x="301" y="67" width="18" height="18" rx="2"/><rect x="1" y="87" width="43" height="18" rx="2"/><rect x="46" y="87" width="18" height="18" rx="2"/><rect x="66" y="87" width="18" height="18" rx="2"/><rect x="86" y="87" width="18" height="18" rx="2"/><rect x="106" y="87" width="18" height="18" rx="2"/><rect x="126" y="87" width="18" height="18" rx="2"/><rect x="146" y="87" width="18" height="18" rx="2"/><rect x="166" y="87" width="18" height="18" rx="2"/><rect x="186" y="87" width="18" height="18" rx="2"/><rect x="206" y="87" width="18" height="18" rx="2"/><rect x="226" y="87" width="18" height="18" rx="2"/><rect x="246" y="87" width="33" height="18" rx="2"/><rect x="281" y="87" width="18" height="18" rx="2"/><rect x="301" y="87" width="18" height="18" rx="2"/><rect x="1" y="107" width="23" height="18" rx="2"/><rect x="26" y="107" width="23" height="18" rx="2"/><rect x="51" y="107" width="23" height="18" rx="2"/><rect x="76" y="107" width="123" height="18" rx="2"/><rect x="201" y="107" width="18" height="18" rx="2"/><rect x="221" y="107" width="18" height="18" rx="2"/><rect x="241" y="107" width="18" height="18" rx="2"/><rect x="261" y="107" width="18" height="18" rx="2"/><rect x="281" y="107" width="18" height="18" rx="2"/><rect x="301" y="107" width="18" height="18" rx="2"/></svg></div>
           <div class="project-copy"><h3>75% keyboard PCB</h3><p>An 84-key keyboard with its own RP2040 circuit instead of a plug-in module. I started it to learn how a PCB gets made.</p><div class="tag-list"><span>KiCad</span><span>RP2040</span><span>PCB</span></div><div class="project-links"><a href="https://github.com/rhdmsrb/keyboard75" target="_blank" rel="noopener noreferrer">Design files <span aria-hidden="true">↗</span></a></div></div>
         </article>
@@ -151,9 +186,11 @@
 
   <footer><a class="brand" href="#home">Danny Ko<span>.</span></a><p>Computer Engineering & Computer Science · USC</p><a href="#home">Back to top ↑</a></footer>
   <script>
-    // The clip plays only while it is on screen, and not at all for visitors who ask for less motion.
-    const clip = document.querySelector('.hands-clip video');
-    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) new IntersectionObserver(([e]) => { if (e.isIntersecting) clip.play().catch(() => {}); else clip.pause(); }, { threshold: .4 }).observe(clip);
+    // The main clips play only while they are on screen, and not at all for visitors who ask for less motion.
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const seen = new IntersectionObserver((entries) => { for (const { target, isIntersecting } of entries) if (isIntersecting) target.play().catch(() => {}); else target.pause(); }, { threshold: .4 });
+      document.querySelectorAll('.hands-clip video').forEach((clip) => seen.observe(clip));
+    }
   </script>
 </body>
 </html>
