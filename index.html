@@ -18,7 +18,7 @@
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles-color.css?v=6">
+  <link rel="stylesheet" href="styles-color.css?v=7">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -143,8 +143,8 @@
         </article>
         <article class="project-card">
           <div class="project-topline"><span>06 / USC FORMULA ELECTRIC</span><span>2026 — PRESENT</span></div>
-          <div class="project-visual visual-telemetry" aria-hidden="true"><div class="telemetry-screen"><small>LIVE TELEMETRY</small><strong>500<span>kbps</span></strong><div class="telemetry-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>CAN NETWORK · DATA STREAM</small></div></div>
-          <div class="project-copy"><h3>Vehicle telemetry systems</h3><p>Implemented CAN-bus telemetry over a 500 kbps vehicle network, supporting real-time data acquisition and driver display systems.</p><div class="tag-list"><span>C</span><span>Embedded systems</span><span>CAN bus</span></div></div>
+          <a class="project-visual visual-monitor" href="images/can-monitor.png" target="_blank" rel="noopener"><img src="images/can-monitor-table.png" alt="A table in the CAN Bus Monitor window listing current, temperature and voltage signals from the inverter. Opens the full window." width="1340" height="536" loading="lazy"></a>
+          <div class="project-copy"><h3>CAN bus monitor for a race car</h3><p>I built a desktop tool that decodes messages from the car’s inverter into readable values such as current, temperature and torque. I also wrote firmware for the data logger’s status LEDs, board ID and log timestamps. That code is in review.</p><div class="tag-list"><span>Python</span><span>Tkinter</span><span>CAN bus</span><span>C</span><span>STM32</span></div><div class="project-links"><a href="https://github.com/SCFormulaElectric/DDAQ-Firmware/pulls?q=is%3Apr+author%3Arhdmsrb" target="_blank" rel="noopener noreferrer">Firmware pull requests <span aria-hidden="true">↗</span></a></div><p class="hands-note">The screenshot shows a recording from the car being replayed.</p></div>
         </article>
         <article class="project-card">
           <div class="project-topline"><span>07 / PERSONAL PROJECT</span><span>2026</span></div>
