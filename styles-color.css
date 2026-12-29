@@ -20,3 +20,4 @@
 /* The photo grows to fill the card, so it lines up with a taller card beside it. */
 .card-photo{display:flex;flex-direction:column}.visual-photo{flex:1 0 260px;height:auto}.visual-photo img{position:absolute;inset:0;object-position:center 68%}
 .project-visual.visual-second{margin-top:10px}
+.hands-clip img{display:block;width:100%;height:auto}
