@@ -205,7 +205,7 @@
     new IntersectionObserver(([entry], watch) => {
       if (!entry.isIntersecting) return;
       watch.disconnect();
-      import('./assets/arm.js').then((m) => m.start(arm, 'assets/panda.glb')).catch(() => {
+      import('./assets/arm.js?v=2').then((m) => m.start(arm, 'assets/panda.glb')).catch(() => {
         // No WebGL: show a still of the arm instead.
         arm.innerHTML = '<img src="assets/panda-still.jpg" alt="">';
         arm.classList.add('is-live');
