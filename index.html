@@ -18,7 +18,7 @@
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles-color.css?v=5">
+  <link rel="stylesheet" href="styles-color.css?v=6">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -133,7 +133,7 @@
         </article>
         <article class="project-card">
           <div class="project-topline"><span>04 / EMBEDDED SYSTEMS</span><span>2026</span></div>
-          <div class="project-visual"><img class="fit" src="images/iot-radar.jpg" alt="The LCD showing two targets with the alarm armed, and the red alarm LED turned on" width="1040" height="416" loading="lazy"></div>
+          <div class="project-visual"><video src="images/iot-radar.mp4" poster="images/iot-radar-poster.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="The radar on a desk. A servo turns the ultrasonic sensor from side to side, next to a Raspberry Pi, a camera and a breadboard."></video></div>
           <div class="project-copy"><h3>IoT radar</h3><p>An ESP32-S3 sweeps an ultrasonic sensor and a Raspberry Pi tracks what it sees with a Kalman filter, then raises an alarm. Built with Nathan Ngo for EE 250.</p><div class="tag-list"><span>ESP32-S3</span><span>C++</span><span>Python</span><span>MQTT</span><span>Raspberry Pi</span></div><div class="project-links"><a href="https://github.com/rhdmsrb/iot-radar" target="_blank" rel="noopener noreferrer">Demo and code <span aria-hidden="true">↗</span></a></div></div>
         </article>
         <article class="project-card">
@@ -190,7 +190,7 @@
     // The main clips play only while they are on screen, and not at all for visitors who ask for less motion.
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       const seen = new IntersectionObserver((entries) => { for (const { target, isIntersecting } of entries) if (isIntersecting) target.play().catch(() => {}); else target.pause(); }, { threshold: .4 });
-      document.querySelectorAll('.hands-clip video').forEach((clip) => seen.observe(clip));
+      document.querySelectorAll('.hands-clip video, .project-visual video').forEach((clip) => seen.observe(clip));
     }
   </script>
 </body>
