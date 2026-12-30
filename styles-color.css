@@ -82,6 +82,7 @@ figcaption,.project-copy .hands-note{color:var(--gray);font-size:.86rem;line-hei
 .experience-item{display:grid;grid-template-columns:3fr 9fr;gap:8px 32px;padding:26px 0;border-top:1px solid var(--line)}
 .experience-item:first-child{border-top:1.5px solid var(--black)}
 .experience-date{color:var(--gray);font-size:.95rem;padding-top:.15em}
+.experience-logo{display:block;width:auto;height:76px;margin-top:14px}.experience-logo.is-app{border-radius:17px}.experience-logo.is-wide{height:20px;margin-top:18px}
 .experience-main h3{font-size:1.3rem;line-height:1.2}
 .experience-org{font-weight:600;margin:3px 0 8px}
 .experience-main p:last-child{color:#3a3a3a;max-width:68ch}
@@ -118,7 +119,7 @@ nav a:hover,footer>a:last-child:hover{text-decoration:underline}
 @media(max-width:620px){
 .site-header{height:auto;flex-wrap:wrap;gap:0 24px;padding-top:12px;padding-bottom:6px}nav{gap:20px;width:100%}html{scroll-padding-top:96px}
 .project-grid{grid-template-columns:1fr}
-.experience-item,.skill-group{grid-template-columns:1fr}.skill-list{grid-template-columns:repeat(2,minmax(0,1fr));font-size:1rem}.course-list{grid-template-columns:1fr}
+.experience-item,.skill-group{grid-template-columns:1fr}.experience-logo{height:56px;margin:10px 0 4px}.experience-logo.is-app{border-radius:13px}.experience-logo.is-wide{height:18px;margin-top:10px}.skill-list{grid-template-columns:repeat(2,minmax(0,1fr));font-size:1rem}.course-list{grid-template-columns:1fr}
 .hero-photo figcaption{flex-direction:column;gap:2px}.hero-photo figcaption span{text-align:left}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important}.arm-hint{display:none}}
