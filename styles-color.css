@@ -93,6 +93,7 @@ figcaption,.project-copy .hands-note{color:var(--gray);font-size:.86rem;line-hei
 .skill-group h3{font-size:.95rem;font-weight:400;font-stretch:100%;letter-spacing:0;color:var(--gray);padding-top:.2em}
 .skill-list{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px 24px;font-size:1.12rem;font-weight:600}
 .skill-list li{display:flex;align-items:center;gap:13px;white-space:nowrap}.logo{width:26px;height:26px;fill:var(--black);flex:none}
+.course-list{grid-template-columns:repeat(2,minmax(0,1fr))}.course-list li{display:block;white-space:normal}.course-list span{display:block;margin-top:2px;font-size:.92rem;font-weight:400;color:var(--gray)}
 
 .contact{max-width:none;background:var(--black);color:var(--white);padding:clamp(72px,10vw,144px) max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)))}
 .contact h2{font-size:clamp(2.6rem,8.2vw,7rem);line-height:.98;margin:0 0 32px -.04em;max-width:15ch;text-wrap:wrap}
@@ -117,7 +118,7 @@ nav a:hover,footer>a:last-child:hover{text-decoration:underline}
 @media(max-width:620px){
 .site-header{height:auto;flex-wrap:wrap;gap:0 24px;padding-top:12px;padding-bottom:6px}nav{gap:20px;width:100%}html{scroll-padding-top:96px}
 .project-grid{grid-template-columns:1fr}
-.experience-item,.skill-group{grid-template-columns:1fr}.skill-list{grid-template-columns:repeat(2,minmax(0,1fr));font-size:1rem}
+.experience-item,.skill-group{grid-template-columns:1fr}.skill-list{grid-template-columns:repeat(2,minmax(0,1fr));font-size:1rem}.course-list{grid-template-columns:1fr}
 .hero-photo figcaption{flex-direction:column;gap:2px}.hero-photo figcaption span{text-align:left}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important}.arm-hint{display:none}}
