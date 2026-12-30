@@ -5,12 +5,14 @@ html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100
 body{margin:0;background:var(--white);color:var(--black);font:400 1rem/1.6 Archivo,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
 h1,h2,h3,h4,p,figure,ul,ol{margin:0;padding:0}
+p,figcaption,.hands-steps span{text-wrap:pretty}
 img,video{display:block;max-width:100%}
 :focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .skip-link{position:absolute;left:-9999px;top:0;background:var(--white);color:var(--black);padding:10px;z-index:20}.skip-link:focus{left:10px;top:10px}
 .icon{width:.85em;height:.85em;fill:currentColor;flex:none;vertical-align:-.06em}a:not(.button)>.icon{margin-left:.28em}
 
 .site-header{position:sticky;top:0;z-index:10;height:64px;background:var(--white);display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)))}
+.site-header.is-stuck{box-shadow:0 1px 0 var(--line)}
 .brand{font-weight:750;font-stretch:112%;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}.brand span{display:none}
 nav{display:flex;gap:28px;overflow-x:auto;scrollbar-width:none}nav a{font-size:.92rem;font-weight:500;text-decoration:none;white-space:nowrap;padding:8px 0}
 
@@ -53,6 +55,7 @@ h3{font-weight:700;font-stretch:108%;letter-spacing:-.018em;text-wrap:balance}
 .project-visual video{object-position:center 60%}
 .project-visual.visual-monitor,.project-visual.visual-monitor img{height:auto}
 .project-visual.visual-board,.project-visual.visual-board img{height:auto}
+.project-visual.visual-monitor{border:1px solid var(--line)}
 .project-visual.visual-second{margin-top:12px}
 /* The photo grows to fill the card, so it lines up with a taller card beside it. */
 .card-photo{display:flex;flex-direction:column}.visual-photo{flex:1 0 300px;height:auto}.visual-photo img{position:absolute;inset:0;object-position:center 68%}
@@ -108,6 +111,12 @@ nav a:hover,footer>a:last-child:hover{text-decoration:underline}
 .button:hover{background:var(--black);color:var(--white)}.button-primary:hover{background:#3a3a3a}.button-dark:hover{background:#d6d6d6;color:var(--black)}
 .project-links a:hover,.inline-link:hover,.social-links a:hover{text-decoration-thickness:2px}
 .arm-hint{display:inline}
+}
+/* Full-width card: the title sits on the left and the text on the right. */
+@media(min-width:861px){
+.copy-wide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,3vw,40px);align-items:start}
+.copy-wide h3{font-size:clamp(1.6rem,2.7vw,2.25rem);line-height:1.06}
+.copy-wide>p,.copy-wide>.hands-note{grid-column:2}.copy-wide>p{grid-row:1}.copy-wide>.tag-list{grid-row:2}.copy-wide>.project-links{grid-row:3}.project-copy.copy-wide>.hands-note{grid-row:2/span 2;margin-top:0}
 }
 @media(max-width:860px){
 .hero{grid-template-columns:1fr}.hero-photo{order:3}
