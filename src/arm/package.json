@@ -1,0 +1,13 @@
+{
+  "name": "arm",
+  "private": true,
+  "scripts": {
+    "build": "esbuild arm.src.js --bundle --minify --format=esm --target=es2020 --outfile=../../assets/arm.js"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
