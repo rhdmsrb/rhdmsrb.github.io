@@ -1,27 +1,30 @@
-import {WebGLRenderer,Scene,PerspectiveCamera,DirectionalLight,HemisphereLight,Group,Vector3,Quaternion,Raycaster,Vector2,Plane,PCFShadowMap,SRGBColorSpace,ACESFilmicToneMapping} from 'three';
+import {WebGLRenderer,Scene,PerspectiveCamera,DirectionalLight,EquirectangularReflectionMapping,Group,Vector3,Quaternion,Raycaster,Vector2,Plane,PCFShadowMap,SRGBColorSpace,ACESFilmicToneMapping} from 'three';
 import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
+import {HDRLoader} from 'three/examples/jsm/loaders/HDRLoader.js';
 import {MeshoptDecoder} from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 
 // Joint limits and rest pose come from the MuJoCo Menagerie model.
 const LIMITS=[[-2.9,2.9],[-1.76,1.76],[-2.9,2.9],[-3.07,-.07],[-2.9,2.9],[-.01,3.75],[-2.9,2.9]];
 const REST=[0,-.35,0,-2.1,0,2.1,.785];
+const TURN=2.8; // studio rotation, radians
 const TIP=.1034; // hand frame to fingertips, metres
 
-export async function start(stage,url){
+export async function start(stage,url,studio){
   const still=matchMedia('(prefers-reduced-motion: reduce)');
   const renderer=new WebGLRenderer({antialias:true,alpha:true});
   renderer.outputColorSpace=SRGBColorSpace;renderer.toneMapping=ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
   renderer.shadowMap.enabled=true;renderer.shadowMap.type=PCFShadowMap;
   const scene=new Scene(),camera=new PerspectiveCamera(26,1,.1,20);
-  scene.add(new HemisphereLight(0xffffff,0x222222,.55));
   const lamp=(x,y,z,i)=>{const l=new DirectionalLight(0xffffff,i);l.position.set(x,y,z);scene.add(l);return l;};
-  const sun=lamp(1.6,3,2.2,2.6);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.radius=3;sun.shadow.bias=-.0004;sun.shadow.normalBias=.03;
+  const sun=lamp(1.6,3,2.2,2.1);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.radius=3;sun.shadow.bias=-.0004;sun.shadow.normalBias=.03;
   Object.assign(sun.shadow.camera,{left:-1.3,right:1.3,top:1.3,bottom:-1.3,near:.5,far:7});
-  lamp(-3,1.6,-2.4,2.4);lamp(2.5,.6,-3,1.1);
+  lamp(-3,1.6,-2.4,1.2);
 
-  const {scene:arm}=await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(url);
+  // A photographed studio lights the arm, so its softboxes show up as highlights on the plastic.
+  const [{scene:arm},light]=await Promise.all([new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(url),new HDRLoader().loadAsync(studio)]);
+  light.mapping=EquirectangularReflectionMapping;scene.environment=light;scene.environmentIntensity=.95;scene.environmentRotation.y=TURN;
   const root=new Group();root.rotation.x=-Math.PI/2;root.add(arm);scene.add(root);
-  arm.traverse(o=>{if(o.isMesh)o.castShadow=o.receiveShadow=true;});
+  arm.traverse(o=>{if(!o.isMesh)return;o.castShadow=o.receiveShadow=true;o.material.roughness=o.material.name==='black'?.32:.26;});
   const links=[1,2,3,4,5,6,7].map(i=>arm.getObjectByName('link'+i));
   const base=links.map(l=>l.quaternion.clone());
   const hand=arm.getObjectByName('hand'),fingers=['left_finger','right_finger'].map(n=>arm.getObjectByName(n));
