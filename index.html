@@ -88,19 +88,19 @@
           <div class="hands">
             <figure class="hands-clip">
               <video src="images/regrasp.mp4" poster="images/regrasp.jpg" width="814" height="690" muted loop playsinline controls preload="none" aria-label="Two simulated robot hands close on a can. The one copying the human motion loses it. The one with regrasp loses it, opens, moves back and holds it."></video>
-              <figcaption>Same hand, same start. Left: the copied motion. Right: with regrasp. Example picked to show the difference.</figcaption>
+              <figcaption>The same hand tries to hold a can. Left: it copies the human motion and misses. Right: it feels the miss, opens and grabs again. The arrow is the test pull (2 g = twice gravity). Example picked to show the difference.</figcaption>
             </figure>
             <div class="project-copy">
               <h3>Human-to-robot grasp retargeting</h3>
-              <p>I moved one human hand motion onto 20 robot hands, then tested 19 of them in simulation to see if the copied grasp holds. Letting the hand feel the object and try again raised the success rate from 61% to 73%.</p>
+              <p><a href="https://arxiv.org/abs/2505.24853" target="_blank" rel="noopener noreferrer" style="white-space:nowrap">DexMachina<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a> found, in simulation, that copying human hand motion often fails to move an object as intended. <a href="https://arxiv.org/abs/2612.23841" target="_blank" rel="noopener noreferrer" style="white-space:nowrap">CR-Grasp<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a> showed that regrasping by touch helps real robot hands, but it stops if the first grasp makes almost no contact. In a personal project, I tested a simple retry rule on 19 simulated hands, for when a hand touches the object and then loses it. The copied grasp held 61% of the time, closing once by touch 64%, and retrying 73%.</p>
               <ol class="hands-steps">
-                <li><b>Copy</b><span>Each hand has different fingers, joints and proportions. A solver finds the joint angles that match the human fingers.</span></li>
-                <li><b>Test</b><span>A close copy can still drop things. One hand was 3.7% off the motion and held 48% of the time. Another was 18.3% off and held 77%.</span></li>
-                <li><b>Fix</b><span>When the hand loses the object, it opens, moves to where it last felt it and closes again.</span></li>
+                <li><b>Copy</b><span>I scripted human grasps and moved them onto 19 hands with different fingers, joints and proportions. A solver finds the joint angles that match the human fingers.</span></li>
+                <li><b>Test</b><span>A close copy can still fail. One hand was 3.7% off the motion and held 48% of the time. Another was 18.3% off and held 77%.</span></li>
+                <li><b>Retry</b><span>When the hand no longer feels the object, it opens, moves to where it last felt it and closes again, up to three times. It is a fixed rule, with no training.</span></li>
               </ol>
               <div class="tag-list"><span>JavaScript</span><span>Python</span><span>MuJoCo</span><span>Retargeting</span><span>three.js</span></div>
               <div class="project-links"><a href="https://rhdmsrb.github.io/robot-hand-portfolio/" target="_blank" rel="noopener noreferrer">Try it with your hand<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a><a href="https://rhdmsrb.github.io/robot-hand-portfolio/#physics" target="_blank" rel="noopener noreferrer">See the grasp test<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a><a href="https://github.com/rhdmsrb/robot-hand-portfolio" target="_blank" rel="noopener noreferrer">Code<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
-              <p class="hands-note">20,180 simulated tries per method in MuJoCo. Not tested on a physical hand. The hand models come from their makers and research teams.</p>
+              <p class="hands-note">20,180 simulated starts per method in MuJoCo, averaged over the hands. Some of the gain may come from the extra tries rather than touch. Touch sensing is ideal, and a lost object stays near the hand instead of falling. Not tested on a physical hand. The hand models come from their makers and research teams.</p>
             </div>
           </div>
         </article>
