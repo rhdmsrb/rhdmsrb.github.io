@@ -82,6 +82,12 @@ document.querySelectorAll('.work video').forEach((clip) => {
   seen.observe(clip);
 });
 
+/* Once the page scrolls under the menu, a thin line marks where the menu ends. */
+const header = document.querySelector('.site-header');
+const markHeader = () => header.classList.toggle('is-stuck', scrollY > 8);
+addEventListener('scroll', markHeader, { passive: true });
+markHeader();
+
 /* The menu marks the section being read. */
 const links = new Map([...document.querySelectorAll('nav a')].map((a) => [a.hash.slice(1), a]));
 const reading = new IntersectionObserver((entries) => {
