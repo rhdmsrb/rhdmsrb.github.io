@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Danny Ko is a USC computer engineering and computer science student building across robotics, embedded systems, and software.">
-  <title>Danny Ko — Robotics, Hardware & Software</title>
+  <meta name="description" content="Danny Ko is a USC computer engineering and computer science student building embedded systems and hardware for robots.">
+  <title>Danny Ko — Embedded Systems & Hardware for Robots</title>
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://rhdmsrb.github.io/">
-  <meta property="og:title" content="Danny Ko — Robotics, Hardware &amp; Software">
-  <meta property="og:description" content="USC computer engineering and computer science student building across robotics, embedded systems, and software.">
-  <meta property="og:image" content="https://rhdmsrb.github.io/images/link-preview.jpg">
+  <meta property="og:title" content="Danny Ko — Embedded Systems &amp; Hardware for Robots">
+  <meta property="og:description" content="USC computer engineering and computer science student building embedded systems and hardware for robots.">
+  <meta property="og:image" content="https://rhdmsrb.github.io/images/link-preview.jpg?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Hi, I’m Danny. Robotics, embedded systems and software. Computer Engineering and Computer Science, USC. Portrait of Danny Ko.">
+  <meta property="og:image:alt" content="Hi, I’m Danny. Embedded systems and hardware for robots. Computer Engineering and Computer Science, USC. Portrait of Danny Ko.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -39,7 +39,7 @@
     <section class="hero" id="home" aria-labelledby="hero-title">
       <h1 id="hero-title">Hi, I’m Danny.</h1>
       <div class="hero-copy">
-        <p class="hero-role">Robotics, embedded systems and software.</p>
+        <p class="hero-role">Embedded systems and hardware for robots.</p>
         <p class="hero-summary">I build at the boundary of software and the physical world, from haptic perception research to vehicle telemetry and custom hardware.</p>
         <p class="hero-seeking">Seeking Summer 2027 internships in robotics and embedded systems.</p>
         <div class="hero-actions">
@@ -59,7 +59,7 @@
         <div class="about-copy">
           <h2 id="about-title">I like making technology move.</h2>
           <p>I’m a Computer Engineering and Computer Science student at the University of Southern California. I’m interested in work that connects sensing, computation, and real-world systems.</p>
-          <p>Right now, I’m researching haptic perception and texture rendering in USC’s HaRVI Lab as a CURVE Fellow, building an iOS product at OctoSolutions AI, and contributing vehicle telemetry systems to USC Formula Electric.</p>
+          <p>Right now, I’m researching haptic perception and texture rendering in USC’s HaRVI Lab as a CURVE Fellow, contributing vehicle telemetry systems to USC Formula Electric, and building an iOS product at OctoSolutions AI.</p>
           <a class="inline-link" href="https://www.linkedin.com/in/dannyeunkyu/" target="_blank" rel="noopener noreferrer">More about me on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
         </div>
         <p class="arm-note">A Franka Panda, the arm in my haptics research. <span class="arm-hint">It follows your pointer. Press to close the gripper.</span></p>
@@ -102,7 +102,7 @@
             </figure>
             <div class="project-copy">
               <h3>Human-to-robot grasp retargeting</h3>
-              <p><a href="https://arxiv.org/abs/2505.24853" target="_blank" rel="noopener noreferrer" style="white-space:nowrap">DexMachina<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a> found, in simulation, that copying human hand motion often fails to move an object as intended. <a href="https://arxiv.org/abs/2612.23841" target="_blank" rel="noopener noreferrer" style="white-space:nowrap">CR-Grasp<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a> showed that regrasping by touch helps real robot hands, but it stops if the first grasp makes almost no contact. In a personal project, I tested a simple retry rule on 19 simulated hands, for when a hand touches the object and then loses it. The copied grasp held 61% of the time, closing once by touch 64%, and retrying 73%.</p>
+              <p>A simple retry rule raised grasp success from 61% to 73% across 19 simulated robot hands. When a hand touches the object and then loses it, it opens and tries again. Closing once by touch, without the retry, held 64% of the time.</p>
               <ol class="hands-steps">
                 <li><b>Copy</b><span>I scripted human grasps and moved them onto 19 hands with different fingers, joints and proportions. A solver finds the joint angles that match the human fingers.</span></li>
                 <li><b>Test</b><span>A close copy can still fail. One hand was 3.7% off the motion and held 48% of the time. Another was 18.3% off and held 77%.</span></li>
@@ -110,7 +110,8 @@
               </ol>
               <div class="tag-list"><span>JavaScript</span><span>Python</span><span>MuJoCo</span><span>Retargeting</span><span>three.js</span></div>
               <div class="project-links"><a href="https://rhdmsrb.github.io/robot-hand-portfolio/" target="_blank" rel="noopener noreferrer">Try it with your hand<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a><a href="https://rhdmsrb.github.io/robot-hand-portfolio/#physics" target="_blank" rel="noopener noreferrer">See the grasp test<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a><a href="https://github.com/rhdmsrb/robot-hand-portfolio" target="_blank" rel="noopener noreferrer">Code<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
-              <p class="hands-note">20,180 simulated starts per method in MuJoCo, averaged over the hands. Some of the gain may come from the extra tries rather than touch. Touch sensing is ideal, and a lost object stays near the hand instead of falling. Not tested on a physical hand. The hand models come from their makers and research teams.</p>
+              <p class="hands-note">Prior work: <a href="https://arxiv.org/abs/2505.24853" target="_blank" rel="noopener noreferrer" style="white-space:nowrap">DexMachina<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a> found, in simulation, that copying human hand motion often fails to move an object as intended. <a href="https://arxiv.org/abs/2612.23841" target="_blank" rel="noopener noreferrer" style="white-space:nowrap">CR-Grasp<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a> showed that regrasping by touch helps real robot hands, but it stops if the first grasp makes almost no contact.</p>
+              <p class="hands-note">A personal project. 20,180 simulated starts per method in MuJoCo, averaged over the hands. Some of the gain may come from the extra tries rather than touch. Touch sensing is ideal, and a lost object stays near the hand instead of falling. Not tested on a physical hand. The hand models come from their makers and research teams.</p>
             </div>
           </div>
         </article>
@@ -179,7 +180,7 @@
         <article id="clo-v" class="project-card">
           <div class="project-topline"><b>iOS development</b><span>2026 – present</span></div>
           <a class="project-visual" href="images/clo-v-feed.jpg" target="_blank" rel="noopener"><img src="images/clo-v.jpg" alt="Two CLO-V screens. The feed asks which of two looks feels more effortless. The welcome screen shows a model in a cream suit." width="1566" height="624" loading="lazy"></a>
-          <div class="project-copy"><h3>CLO-V, a clothing voting app</h3><p>Developing a full-stack iOS app with 10+ user-facing screens and 30+ backend operations across authentication, photo voting, social groups, and notifications.</p><div class="tag-list"><span>SwiftUI</span><span>Supabase</span><span>iOS</span></div><div class="project-links"><a href="https://github.com/rhdmsrb/Clo-v" target="_blank" rel="noopener noreferrer">Code<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div></div>
+          <div class="project-copy"><h3>CLO-V, a clothing voting app</h3><p>An iOS app where people vote on outfit photos, in beta on TestFlight with 10+ testers. I’m building the full stack: 10+ screens and 30+ backend operations across authentication, photo voting, social groups, and notifications.</p><div class="tag-list"><span>SwiftUI</span><span>Supabase</span><span>iOS</span></div></div>
         </article>
         <article id="can-monitor" class="project-card">
           <div class="project-topline"><b>Vehicle electronics</b><span>2026 – present</span></div>
@@ -190,7 +191,7 @@
         <article id="ai-car" class="project-card card-photo">
           <div class="project-topline"><b>Computer vision</b><span>2026</span></div>
           <a class="project-visual visual-photo" href="images/ai-car.jpg" target="_blank" rel="noopener"><img src="images/ai-car.jpg" alt="The car on a desk, seen from above: four wheels, two rechargeable batteries, a voltmeter and a Raspberry Pi with the camera’s ribbon cable plugged in. Opens the full photo." width="1200" height="1600" loading="lazy"></a>
-          <div class="project-copy"><h3>Autonomous AI car</h3><p>Trained a 252K-parameter CNN on Raspberry Pi for camera-based lane following. Added parallel SSD MobileNetV2 detection to stop for pedestrians.</p><div class="tag-list"><span>Python</span><span>TensorFlow</span><span>Raspberry Pi</span><span>OpenCV</span></div><div class="project-links"><a href="https://github.com/rhdmsrb/raspberry-pi-aicar" target="_blank" rel="noopener noreferrer">Code<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div></div>
+          <div class="project-copy"><h3>Autonomous AI car</h3><p>Trained a 252K-parameter CNN and ran it on a Raspberry Pi for camera-based lane following. Added parallel SSD MobileNetV2 detection to stop for pedestrians.</p><div class="tag-list"><span>Python</span><span>TensorFlow</span><span>Raspberry Pi</span><span>OpenCV</span></div><div class="project-links"><a href="https://github.com/rhdmsrb/raspberry-pi-aicar" target="_blank" rel="noopener noreferrer">Code<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div></div>
         </article>
         <article id="keyboard" class="project-card project-featured">
           <div class="project-topline"><b>PCB design</b><span>In progress</span></div>
@@ -207,10 +208,10 @@
       </div>
       <div class="experience-list">
         <article class="experience-item"><div class="experience-date">Aug 2026 – present<img class="experience-logo" src="images/logos/harvi-lab.png" width="220" height="240" alt=""></div><div class="experience-main"><h3>Undergraduate Researcher</h3><p class="experience-org"><a href="https://sites.usc.edu/culbertson/" target="_blank" rel="noopener noreferrer">HaRVI Lab</a> · USC</p><p>CURVE Fellow. Conduct funded undergraduate research on humanoid haptic perception and texture rendering under Professor Heather Culbertson.</p></div></article>
-        <article class="experience-item"><div class="experience-date">Aug 2026 – present<img class="experience-logo is-app" src="images/logos/clo-v.png" width="192" height="192" alt=""></div><div class="experience-main"><h3>Full-stack Developer</h3><p class="experience-org">OctoSolutions AI</p><p>Building a full-stack iOS clothing voting app in SwiftUI and Supabase, spanning app screens and backend operations.</p></div></article>
-        <article class="experience-item"><div class="experience-date">Aug 2026 – present<img class="experience-logo" src="images/logos/usc-formula-electric.svg" width="93" height="89" alt=""></div><div class="experience-main"><h3>Systems Communications</h3><p class="experience-org"><a href="https://www.uscformulae.com/" target="_blank" rel="noopener noreferrer">USC Formula Electric</a></p><p>Developing vehicle telemetry over a CAN-bus network for real-time data acquisition and driver displays.</p></div></article>
+        <article class="experience-item"><div class="experience-date">Aug 2026 – present<img class="experience-logo is-app" src="images/logos/clo-v.png" width="192" height="192" alt=""></div><div class="experience-main"><h3>Full-stack Developer</h3><p class="experience-org">OctoSolutions AI</p><p>Shipped CLO-V, an iOS clothing voting app, to TestFlight with 10+ beta testers. Building both the SwiftUI app and its Supabase backend.</p></div></article>
+        <article class="experience-item"><div class="experience-date">Aug 2026 – present<img class="experience-logo" src="images/logos/usc-formula-electric.svg" width="93" height="89" alt=""></div><div class="experience-main"><h3>Systems Communications</h3><p class="experience-org"><a href="https://www.uscformulae.com/" target="_blank" rel="noopener noreferrer">USC Formula Electric</a></p><p>Built a desktop monitor that decodes CAN bus messages from the car’s inverter. Writing STM32 firmware for the data logger, now in review.</p></div></article>
         <article class="experience-item"><div class="experience-date">Mar – Jun 2026<img class="experience-logo is-wide" src="images/logos/rlwrld.svg" width="160" height="25" alt=""></div><div class="experience-main"><h3>AI & Robotics Research and Strategy Intern</h3><p class="experience-org"><a href="https://rlwrld.ai/" target="_blank" rel="noopener noreferrer">RLWRLD</a></p><p>Curated 200+ hours of robot manipulation data across 18 tasks and 55 deployment environments; prepared benchmark reports and technical briefings. Named in the acknowledgments of the <a href="https://arxiv.org/pdf/2605.03269v2#page=40" target="_blank" rel="noopener noreferrer">RLDX-1 technical report</a> (<a href="https://rlwrld.ai/rldx-1" target="_blank" rel="noopener noreferrer">blog post</a>).</p></div></article>
-        <article class="experience-item"><div class="experience-date">Aug 2024 – Feb 2026<img class="experience-logo" src="images/logos/roka-12th-division.svg" width="1612" height="2048" alt=""></div><div class="experience-main"><h3>Signals Intelligence & Electromagnetic Warfare Operator</h3><p class="experience-org">Republic of Korea Army</p><p>Analyzed real-time electromagnetic spectrum data to detect, classify, and track signal activity in continuous mission environments.</p></div></article>
+        <article class="experience-item"><div class="experience-date">Aug 2024 – Feb 2026<img class="experience-logo" src="images/logos/roka-12th-division.svg" width="1612" height="2048" alt=""></div><div class="experience-main"><h3>Signals Intelligence & Electromagnetic Warfare Operator, Squad Leader</h3><p class="experience-org">Republic of Korea Army</p><p>Analyzed real-time electromagnetic spectrum data to detect, classify, and track signal activity in continuous mission environments. Led and trained 20+ personnel. Received the Division Commander’s Commendation as 1 of 10 top-performing surveillance operators in a division of 8,000+.</p></div></article>
       </div>
     </section>
 
@@ -220,7 +221,7 @@
     </section>
 
     <section class="contact section-wrap" id="contact" aria-labelledby="contact-title">
-      <div class="contact-copy"><h2 id="contact-title">Let’s build something real.</h2><p>I’m interested in opportunities across robotics, hardware, and software. I’d be glad to hear from you.</p><a class="button button-dark" href="mailto:dannyko@usc.edu">Email Danny<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a><div class="social-links"><a href="https://www.linkedin.com/in/dannyeunkyu/" target="_blank" rel="noopener noreferrer">LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a><a href="https://github.com/rhdmsrb" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a><a href="Danny-Ko-Resume.pdf" target="_blank" rel="noopener">Resume<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div></div>
+      <div class="contact-copy"><h2 id="contact-title">Let’s build something real.</h2><p>I’m interested in opportunities in robotics, embedded systems and hardware. I’d be glad to hear from you.</p><a class="button button-dark" href="mailto:dannyko@usc.edu">Email Danny<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a><div class="social-links"><a href="https://www.linkedin.com/in/dannyeunkyu/" target="_blank" rel="noopener noreferrer">LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a><a href="https://github.com/rhdmsrb" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a><a href="Danny-Ko-Resume.pdf" target="_blank" rel="noopener">Resume<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div></div>
     </section>
   </main>
 
