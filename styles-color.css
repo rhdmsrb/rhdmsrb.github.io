@@ -71,6 +71,7 @@ h3{font-weight:700;font-stretch:108%;letter-spacing:-.018em;text-wrap:balance}
 .project-links{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:18px;font-weight:600}
 .hands{display:grid;grid-template-columns:7fr 5fr;gap:clamp(24px,3.4vw,48px);align-items:start}
 .hands-clip img,.hands-clip video{width:100%;height:auto;background:var(--soft)}
+.hands+.hands{margin-top:clamp(40px,4.5vw,60px)}
 .hands .project-copy{padding-top:0}
 .hands .project-copy h3{font-size:clamp(1.6rem,2.7vw,2.25rem);line-height:1.06;margin-bottom:16px}
 figcaption,.project-copy .hands-note{color:var(--gray);font-size:.86rem;line-height:1.5}
